@@ -34,7 +34,8 @@
       "tags": ["AI & ML"],
       "icon": null,
       "contentFile": "data/projects/catan-agents.html",
-      "status": "published",
+      "status": "coming-soon",
+      "badge": "Under development",
       "links": [
         { "label": "Merlyn Labs", "url": "https://merlyn-labs.com", "external": true }
       ]

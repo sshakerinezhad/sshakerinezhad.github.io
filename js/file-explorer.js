@@ -83,6 +83,7 @@ const FileExplorer = {
       <div class="explorer-item${item.status === 'coming-soon' ? ' coming-soon' : ''}" data-id="${item.id}">
         <img class="explorer-item-icon" src="${item.icon || 'images/icons/folder.png'}" alt="">
         <span class="explorer-item-title">${item.title}</span>
+        ${item.badge ? `<span class="explorer-item-badge">${item.badge}</span>` : ''}
       </div>
     `).join('');
 

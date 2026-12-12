@@ -100,6 +100,11 @@
   max-width: 80px;
 }
 
+.explorer-item-badge {
+  font-size: 9px;
+  max-width: 80px;
+}
+
 /* Coming soon items - grayed out */
 .explorer-item.coming-soon {
   opacity: 0.5;
